@@ -32,27 +32,27 @@ Total: **36,163** lines of code across **190** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.15` (2026-04-11)
-- **Last commit**: 2026-08-07
+- **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 350 · **Forks**: 60 · **Open issues**: 23 · **Contributors**: 5
+- **Stars**: 351 · **Forks**: 60 · **Open issues**: 23 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 43 · **Open PRs**: 4 · **Closed issues**: 16 · **Open issues**: 7 · **Commits**: 386
+- **Releases**: 7 · **Merged PRs**: 44 · **Open PRs**: 3 · **Closed issues**: 16 · **Open issues**: 7 · **Commits**: 388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 2 | 0 | 1 | 1 |
-| 360d | 2026-01-05 | 6 | 25 | 4 | 7 | 5 | 160 |
-| last720d | 2025-01-10 | 7 | 43 | 4 | 16 | 7 | 386 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-10-03 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-07-05 | 0 | 1 | 1 | 0 | 1 | 2 |
+| 360d | 2026-01-06 | 6 | 26 | 3 | 7 | 5 | 161 |
+| last720d | 2025-01-11 | 7 | 44 | 3 | 16 | 7 | 388 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for deadend-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:18:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:51:46Z._
